@@ -1,0 +1,10 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<body class="bg-light py-5">
+    <div class="container col-md-4 card p-4 shadow text-center">
+        <h2>Academic Certificate</h2>
+        <img src="data:image/png;base64,{{ qr_code }}" class="img-fluid my-3 p-3 border">
+        <h5>ID: {{ cert_id }}</h5>
+        <p class="text-success fw-bold">Verified on Layer-2 Rollup</p>
+        <a href="/dashboard" class="btn btn-link">Back</a>
+    </div>
+</body>
